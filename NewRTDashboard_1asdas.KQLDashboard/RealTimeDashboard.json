@@ -79,7 +79,7 @@
         "kind": "inline",
         "dataSourceId": "c9df750b-af96-4cd3-ae07-c7c2b894ccc3"
       },
-      "text": "Stocks\n| take 12",
+      "text": "Stocks\n| take 22",
       "id": "bf7f091c-e850-4907-8813-e35f85de1eb7",
       "usedVariables": []
     }
