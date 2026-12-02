@@ -63,8 +63,7 @@
       "databaseArtifactId": "f1d2a96f-5e6e-4587-8135-b494932ebeb3",
       "database": "f1d2a96f-5e6e-4587-8135-b494932ebeb3",
       "workspace": "00000000-0000-0000-0000-000000000000",
-      "id": "c9df750b-af96-4cd3-ae07-c7c2b894ccc3",
-      "shouldAuthenticateWithItemIdentity": true
+      "id": "c9df750b-af96-4cd3-ae07-c7c2b894ccc3"
     }
   ],
   "pages": [
@@ -79,7 +78,7 @@
         "kind": "inline",
         "dataSourceId": "c9df750b-af96-4cd3-ae07-c7c2b894ccc3"
       },
-      "text": "Stocks\n| take 8",
+      "text": "Stocks\n| take 74",
       "id": "bf7f091c-e850-4907-8813-e35f85de1eb7",
       "usedVariables": []
     }
